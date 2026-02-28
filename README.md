@@ -1,23 +1,23 @@
-# 🌐 Local Network Stats
+# Local Network Stats
 
-A lightweight, terminal-based Python dashboard for offline network monitoring — built for Raspberry Pi, Linux boxes, or any machine with a terminal. No browser, no web server — just clean network stats in your terminal.
-
----
-
-## 🚀 Features
-
-- ✅ Local IP and public IP detection
-- ✅ Connection status (online/offline)
-- ✅ Real-time bandwidth usage (sent/received)
-- ✅ One-click speed test (download/upload)
-- ✅ Offline-first: no persistent internet required
-- ✅ Clean terminal interface using `rich`
-
----
-
-## 📦 Installation
-
-Clone this repo and install dependencies:
-
+## Installation
+To install the required dependencies, run the following command:
 ```bash
 pip install -r requirements.txt
+```
+
+## Usage
+To run the project, use the following command:
+```bash
+python3 main.py
+```
+
+## Features
+- Monitor local network statistics in real-time.
+- Provides insights into bandwidth usage.
+- Allows tracking of connected devices.
+
+## Troubleshooting
+- **Issue**: If you encounter a `ModuleNotFoundError`, make sure you have installed all the dependencies.
+- **Issue**: If the application fails to run, check your Python version (it should be Python 3.x).
+- **Tip**: Ensure you have the necessary permissions to access network interfaces.
